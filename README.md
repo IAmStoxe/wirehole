@@ -501,6 +501,9 @@ Test your VPN with these steps:
 1. Connect a client to the VPN.
 2. Open https://dnsleaktest.com and start the standard test.
 3. The test must show one server only. The server must be your own server.
+   For a second check, https://www.anonymflow.com/en/tools/dns-leak-test lists
+   each resolver that answered with its network and country. With Unbound the
+   only entry must be the public address of your server.
 4. Open the Pi-hole page and look at the query log. The log must show the
    queries of your client.
 
